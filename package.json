@@ -1,0 +1,15 @@
+{
+  "name": "rania-ismail-c45-node.js-sun-wed-1-4pm-dokki-assignment4-express",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start:dev": "node --watch main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
