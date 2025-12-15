@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": "1bf37a36-927d-4c80-8a74-213660af82cc",
+      "name": "ali Ahmed",
+      "email": "ali200@gmail.com",
+      "password": "alilol@123",
+      "age": 25
+    },
+    {
+      "id": "7935494e-756d-4a38-b4b7-09d7504cfa8a",
+      "name": "ali",
+      "email": "ali20@gmail.com",
+      "password": "alilol@123",
+      "age": 25
+    },
+    {
+      "id": "2",
+      "name": "ali",
+      "email": "ali20@gmail.com",
+      "password": "alilol@123",
+      "age": 25
+    },
+    {
+      "id": "d",
+      "name": "ali",
+      "email": "ali20@gail.com",
+      "password": "alilol@123",
+      "age": 25
+    }
+  ]
+}
